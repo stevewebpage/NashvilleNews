@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-11-28 13:07 UTC",
+  "updated": "2026-11-28 20:59 UTC",
   "stories": [
+    {
+      "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
+    },
+    {
+      "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
+    },
     {
       "title": "New wave of Democratic attorneys general may reshape the justice system",
       "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas"
@@ -9,14 +17,6 @@
     {
       "title": "17 films to see before New Year's, from Oscar-bait to blockbusters",
       "link": "https://www.npr.org/2026/11/27/nx-s1-6010507/avengers-doomsday-dune-part-three-artificial-jumanji-the-debut-movies-in-theaters"
-    },
-    {
-      "title": "French cinema star Gérard Depardieu ordered to stand trial for rape and sexual assault",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6055559/gerard-depardieu-trial-rape-france"
-    },
-    {
-      "title": "From Thanksgiving blackouts to Black Friday, a holiday hit by wild weather and economic woes",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6054884/thanksgiving-weather-black-friday"
     }
   ]
 }
