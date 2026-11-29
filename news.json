@@ -1,22 +1,22 @@
 {
   "source": "NPR",
-  "updated": "2026-11-28 20:59 UTC",
+  "updated": "2026-11-29 02:10 UTC",
   "stories": [
+    {
+      "title": "After historic Macy's Parade postponement, marching bands fundraise to stay in New York",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6056401/macys-parade-marching-bands-fundraise-new-york"
+    },
     {
       "title": "EPA says initial tests show no toxic lead contamination in Iowa following detonation",
       "link": "https://www.npr.org/2026/11/28/nx-s1-6056359/epa-results-iowa-lead-testing"
     },
     {
+      "title": "Iowa farmer Sue Dyer on life after a chemical explosion left safety in question",
+      "link": "https://www.npr.org/2026/11/28/nx-s1-6054072/iowa-farmer-sue-dyer-on-life-after-a-chemical-explosion-left-safety-in-question"
+    },
+    {
       "title": "An explosion at a school in eastern Afghanistan kills 10, wounds 110",
       "link": "https://www.npr.org/2026/11/28/nx-s1-6056284/explosion-school-eastern-afghanistan"
-    },
-    {
-      "title": "New wave of Democratic attorneys general may reshape the justice system",
-      "link": "https://www.npr.org/2026/11/28/g-s1-155837/democratic-attorneys-general-justice-system-texas"
-    },
-    {
-      "title": "17 films to see before New Year's, from Oscar-bait to blockbusters",
-      "link": "https://www.npr.org/2026/11/27/nx-s1-6010507/avengers-doomsday-dune-part-three-artificial-jumanji-the-debut-movies-in-theaters"
     }
   ]
 }
