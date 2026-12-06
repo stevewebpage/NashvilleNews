@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-12-05 20:36 UTC",
+  "updated": "2026-12-06 02:22 UTC",
   "stories": [
+    {
+      "title": "Fort Hood shooter executed by army firing squad",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6065766/fort-hood-shooter-executed-by-army-firing-squad"
+    },
+    {
+      "title": "What you need to know about new White House press secretary Mike Waltz",
+      "link": "https://www.npr.org/2026/12/05/nx-s1-6066553/white-house-press-secretary-mike-waltz"
+    },
     {
       "title": "'I am certainly not a hero.' Luigi Mangione pens apology letter ahead of sentencing",
       "link": "https://www.npr.org/2026/12/05/nx-s1-6066529/luigi-mangione-apology-letter"
@@ -9,14 +17,6 @@
     {
       "title": "Trump pardons jazz singer Billie Holiday, dozens of others",
       "link": "https://www.npr.org/2026/12/05/nx-s1-6066474/trump-pardons-billie-holiday"
-    },
-    {
-      "title": "It's not easy being Mr. Darcy",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6065799/netflix-pride-and-prejudice-review"
-    },
-    {
-      "title": "A Zimbabwean writer won a prestigious literary award, then came the AI allegations",
-      "link": "https://www.npr.org/2026/12/05/nx-s1-6059422/zimbabwe-writer-literary-awards-ai-allegations-caine-atlantic"
     }
   ]
 }
