@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-12-06 20:37 UTC",
+  "updated": "2026-12-07 02:36 UTC",
   "stories": [
+    {
+      "title": "Israel's Gadi Eisenkot announces formation of government",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6065501/israels-gadi-eisenkot-announces-formation-of-government"
+    },
+    {
+      "title": "Gadi Eisenkot set to become Israel's next prime minister: Here's what to know",
+      "link": "https://www.npr.org/2026/12/06/nx-s1-6064107/israel-new-prime-minister-eisenkot"
+    },
     {
       "title": "A skyscraper in Saudi Arabia's capital is hit in attack claimed by Iran-backed Houthis",
       "link": "https://www.npr.org/2026/12/06/g-s1-157736/skyscraper-saudi-arabia-capital-iran-backed-houthis"
@@ -9,14 +17,6 @@
     {
       "title": "Israeli strike kills Hamas military chief in Gaza",
       "link": "https://www.npr.org/2026/12/06/nx-s1-6067055/israeli-strike-kills-hamas-military-chief-in-gaza"
-    },
-    {
-      "title": "​Democratic leader Chuck Schumer to retire at the end of 2028",
-      "link": "https://www.npr.org/2026/12/06/g-s1-157724/senate-democratic-leader-chuck-schumer-says-he-will-not-seek-reelection-in-2028"
-    },
-    {
-      "title": "Could a new treatment for West Nile and dengue come from… iguanas?",
-      "link": "https://www.npr.org/2026/12/06/nx-s1-6066552/new-treatment-virus-west-nile-dengue-iguanas"
     }
   ]
 }
