@@ -1,7 +1,11 @@
 {
   "source": "NPR",
-  "updated": "2026-12-17 00:13 UTC",
+  "updated": "2026-12-17 06:04 UTC",
   "stories": [
+    {
+      "title": "Trump vetoes second Epstein transparency bill",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6070704/donald-trump-veto-jeffrey-epstein"
+    },
     {
       "title": "A Trump order led to an English-only federal voter registration form and a lawsuit",
       "link": "https://www.npr.org/2026/12/16/nx-s1-6080202/federal-voter-registration-form-multilingual-support"
@@ -11,12 +15,8 @@
       "link": "https://www.npr.org/2026/12/16/nx-s1-6081681/google-says-it-will-let-schools-turn-off-its-ai-features-following-a-1b-settlement"
     },
     {
-      "title": "'Morning Edition' hosts revisit their favorite interviews of 2026",
-      "link": "https://www.npr.org/2026/12/16/g-s1-159699/morning-edition-favorite-interviews-2026"
-    },
-    {
-      "title": "A blue 5-gallon bucket went viral over the weekend. Yep, a bucket",
-      "link": "https://www.npr.org/2026/12/16/nx-s1-6079958/bucket-viral-bluesky-multipail"
+      "title": "Supreme Court to hear Trump's appeal of E. Jean Carroll defamation verdict",
+      "link": "https://www.npr.org/2026/12/16/nx-s1-6081351/e-jean-carroll-trump-defamation-supreme-court"
     }
   ]
 }
