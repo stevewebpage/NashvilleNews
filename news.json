@@ -1,22 +1,22 @@
 {
   "source": "NPR",
-  "updated": "2026-12-17 13:18 UTC",
+  "updated": "2026-12-17 19:04 UTC",
   "stories": [
     {
-      "title": "How to stop trying to fix yourself and unlock contentment",
+      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
+    },
+    {
+      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
+    },
+    {
+      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher"
+    },
+    {
+      "title": "Forget the resolutions. 5 shifts to unlock joy",
       "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger"
-    },
-    {
-      "title": "Philippine senators find Sara Duterte guilty of having unexplained wealth",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6082614/philippines-sara-duterte-guilty-impeachment-trial"
-    },
-    {
-      "title": "'Walking soccer' keeps athletes on the field into old age",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6078883/walking-soccer-senior-athletes-old-age-movement-aging"
-    },
-    {
-      "title": "The 'China Shock' led to mass layoffs in the 2000s. How can the U.S. better prepare for AI?",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6003539/china-shock-layoffs-lessons-for-ai"
     }
   ]
 }
