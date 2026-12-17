@@ -1,22 +1,22 @@
 {
   "source": "NPR",
-  "updated": "2026-12-17 19:04 UTC",
+  "updated": "2026-12-17 22:50 UTC",
   "stories": [
+    {
+      "title": "The EU fines TikTok $2 billion over its 'addictive' design",
+      "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+    },
+    {
+      "title": "Musical gifts for Christmas present, inspired by Christmases past",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6078882/christmas-music-with-kat-edmonson"
+    },
+    {
+      "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
+    },
     {
       "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
       "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
-    },
-    {
-      "title": "U.S. population growth slows sharply as 17 states and Washington, D.C. see declines",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6078621/census-us-population-growth-slows"
-    },
-    {
-      "title": "After taking abortion pills, most who go to the doctor want to know the drugs worked",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6070804/abortion-mifepristone-misoprostol-guttmacher"
-    },
-    {
-      "title": "Forget the resolutions. 5 shifts to unlock joy",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-5996691/2027-resolutions-happiness-mindset-robert-waldinger"
     }
   ]
 }
