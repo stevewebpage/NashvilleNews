@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-12-18 16:19 UTC",
+  "updated": "2026-12-18 21:12 UTC",
   "stories": [
+    {
+      "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
+    },
+    {
+      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
+    },
     {
       "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
@@ -9,14 +17,6 @@
     {
       "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
-    },
-    {
-      "title": "'Artificial,' ChatGPT's origin story, is the year's funniest horror or scariest comedy",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6078300/artificial-review-ai-chatgpt"
-    },
-    {
-      "title": "Gary Shteyngart's essays are 'pure pleasure' in 'The Sensualist'",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6060137/gary-shteyngart-the-sensualist-review"
     }
   ]
 }
