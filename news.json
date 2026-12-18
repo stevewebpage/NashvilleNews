@@ -1,10 +1,14 @@
 {
   "source": "NPR",
-  "updated": "2026-12-17 22:50 UTC",
+  "updated": "2026-12-18 02:26 UTC",
   "stories": [
     {
       "title": "The EU fines TikTok $2 billion over its 'addictive' design",
       "link": "https://www.npr.org/2026/12/17/g-s1-160040/eu-fines-tiktok"
+    },
+    {
+      "title": "Sen. Cortez Masto says Commerce Secretary Lutnick failed to enforce U.S. export laws",
+      "link": "https://www.npr.org/2026/12/17/nx-s1-6080219/sen-cortez-masto-says-commerce-secretary-lutnick-failed-to-enforce-u-s-export-laws"
     },
     {
       "title": "Musical gifts for Christmas present, inspired by Christmases past",
@@ -13,10 +17,6 @@
     {
       "title": "Congress overwhelmingly overrides Trump veto and passes second Epstein bill into law",
       "link": "https://www.npr.org/2026/12/17/nx-s1-6083878/donald-trump-jeffrey-epstein-transparency"
-    },
-    {
-      "title": "In combative Senate Banking Committee hearing, Lutnick defends his approach to Nvidia",
-      "link": "https://www.npr.org/2026/12/17/nx-s1-6078568/takeaways-lutnick-commerce-senate-nvidia"
     }
   ]
 }
