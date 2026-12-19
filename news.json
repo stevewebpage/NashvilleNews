@@ -1,22 +1,22 @@
 {
   "source": "NPR",
-  "updated": "2026-12-19 00:36 UTC",
+  "updated": "2026-12-19 06:22 UTC",
   "stories": [
     {
-      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "title": "House ethics panel refers Rep. Cory Mills for criminal investigation",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+    },
+    {
+      "title": "Within Asian American communities, what would 'Justice for Jacky' look like?",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6079956/within-asian-american-communities-what-would-justice-for-jacky-look-like"
+    },
+    {
+      "title": "Italian Americans celebrate the Feast of the Seven Fishes",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6038886/italian-americans-celebrate-the-feast-of-the-seven-fishes"
     },
     {
       "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
-    },
-    {
-      "title": "Is cheaper gasoline on the way? Congress votes to make E15 legal year-round",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-5823849/e15-cheaper-gasoline-ethanol-farm-bill"
-    },
-    {
-      "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
     }
   ]
 }
