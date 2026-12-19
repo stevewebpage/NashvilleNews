@@ -1,7 +1,11 @@
 {
   "source": "NPR",
-  "updated": "2026-12-19 18:29 UTC",
+  "updated": "2026-12-19 22:14 UTC",
   "stories": [
+    {
+      "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
+    },
     {
       "title": "Raffi's song 'I Wonder If I'm Growing' celebrates 50 years with a new kids' book",
       "link": "https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen"
@@ -13,10 +17,6 @@
     {
       "title": "High fuel costs are eating into city budgets, which has a domino effect",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities"
-    },
-    {
-      "title": "All kids want for Christmas …  is a dumpling-shaped squishy",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6078679/2026-toys-squishy-slime"
     }
   ]
 }
