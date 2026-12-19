@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-12-19 13:18 UTC",
+  "updated": "2026-12-19 18:29 UTC",
   "stories": [
+    {
+      "title": "Raffi's song 'I Wonder If I'm Growing' celebrates 50 years with a new kids' book",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen"
+    },
+    {
+      "title": "As in-laws take their property, these widows have no time to mourn",
+      "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
+    },
     {
       "title": "High fuel costs are eating into city budgets, which has a domino effect",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities"
@@ -9,14 +17,6 @@
     {
       "title": "All kids want for Christmas …  is a dumpling-shaped squishy",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6078679/2026-toys-squishy-slime"
-    },
-    {
-      "title": "Fresh Air Weekend: Filmmaker Jesse Eisenberg; 'Misty Green' actor Rosalind Eleazar",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6083914/fresh-air-weekend-filmmaker-jesse-eisenberg-misty-green-actor-rosalind-eleazar"
-    },
-    {
-      "title": "Former employees say OpenAI and Anthropic prioritized winning over safety",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6081685/openai-anthropic-prioritized-winning-over-safety"
     }
   ]
 }
