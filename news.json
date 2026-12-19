@@ -1,7 +1,11 @@
 {
   "source": "NPR",
-  "updated": "2026-12-18 21:12 UTC",
+  "updated": "2026-12-19 00:36 UTC",
   "stories": [
+    {
+      "title": "Rep. Cory Mills referred to DOJ over cash payments, alleged misconduct",
+      "link": "https://www.npr.org/2026/12/18/nx-s1-6085720/cory-mills-investigation-doj-ethics-cash"
+    },
     {
       "title": "Congress passes long-awaited farm bill, with 2-year delay to federal SNAP cuts",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6076328/farm-bill-snap-food-assistance-delay-cuts"
@@ -13,10 +17,6 @@
     {
       "title": "In the fight over the Epstein files, Thomas Massie gets the last word over Trump",
       "link": "https://www.npr.org/2026/12/18/nx-s1-6084816/thomas-massie-epstein-files-trump-veto-override"
-    },
-    {
-      "title": "Whistleblower warns FAA's 'hasty' rollout of AI tool puts flying public at risk",
-      "link": "https://www.npr.org/2026/12/18/nx-s1-6082261/faa-whistleblower-ai-safety-risk"
     }
   ]
 }
