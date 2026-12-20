@@ -1,7 +1,11 @@
 {
   "source": "NPR",
-  "updated": "2026-12-19 22:14 UTC",
+  "updated": "2026-12-20 01:06 UTC",
   "stories": [
+    {
+      "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
+    },
     {
       "title": "Rubio says Somali refugees are a 'threat,' moves to deport thousands",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6086253/rubio-somali-refugees-threat"
@@ -13,10 +17,6 @@
     {
       "title": "As in-laws take their property, these widows have no time to mourn",
       "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
-    },
-    {
-      "title": "High fuel costs are eating into city budgets, which has a domino effect",
-      "link": "https://www.npr.org/2026/12/19/nx-s1-6047805/diesel-fuel-gas-city-budgets-cities"
     }
   ]
 }
