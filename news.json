@@ -1,7 +1,11 @@
 {
   "source": "NPR",
-  "updated": "2026-12-20 01:06 UTC",
+  "updated": "2026-12-20 06:29 UTC",
   "stories": [
+    {
+      "title": "A U.S. soldier was convicted of fraud over Maduro raid bets. Here's what to know",
+      "link": "https://www.npr.org/2026/12/19/nx-s1-6086265/fraud-maduro-raid-bets-polymarket"
+    },
     {
       "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
       "link": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast"
@@ -13,10 +17,6 @@
     {
       "title": "Raffi's song 'I Wonder If I'm Growing' celebrates 50 years with a new kids' book",
       "link": "https://www.npr.org/2026/12/19/nx-s1-5902248/picture-this-i-wonder-if-im-growing-raffi-jon-klassen"
-    },
-    {
-      "title": "As in-laws take their property, these widows have no time to mourn",
-      "link": "https://www.npr.org/2026/12/19/g-s1-156274/widows-property-kenya"
     }
   ]
 }
