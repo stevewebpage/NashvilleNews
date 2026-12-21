@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-12-21 02:15 UTC",
+  "updated": "2026-12-21 09:09 UTC",
   "stories": [
+    {
+      "title": "Frankie Valli, frontman of Four Seasons and inspiration behind Jersey Boys musical, dies at 92",
+      "link": "https://www.npr.org/2026/12/21/847583087/frankie-valli-the-four-seasons-obituary"
+    },
+    {
+      "title": "Many Americans balk at AI in a new poll; Timothée Chalamet is right there with them",
+      "link": "https://www.npr.org/2026/12/20/nx-s1-6087209/timothee-chalamet-snl-ai"
+    },
     {
       "title": "The Bad Plus says goodbye after 27 years, on the stage where it all began",
       "link": "https://www.npr.org/2026/12/20/nx-s1-6080253/the-bad-plus-goodbye-dakota"
@@ -9,14 +17,6 @@
     {
       "title": "Struggling to restart an old habit? Sign up for Life Kit's Guide to Trying Again",
       "link": "https://www.npr.org/2026/12/20/g-s1-159191/restart-old-habit-life-kit-guide-trying-again"
-    },
-    {
-      "title": "Senate burns the midnight oil in last gasp of 119th Congress",
-      "link": "https://www.npr.org/2026/12/20/nx-s1-6086783/senate-burns-the-midnight-oil-in-last-gasp-of-119th-congress"
-    },
-    {
-      "title": "Pope welcomes Christmas initiatives of Cuba prisoner release and ceasefire in Ukraine",
-      "link": "https://www.npr.org/2026/12/20/g-s1-160583/pope-welcomes-christmas-initiatives-of-cuba-prisoner-release-and-ceasefire-in-ukraine"
     }
   ]
 }
