@@ -1,22 +1,22 @@
 {
   "source": "NPR",
-  "updated": "2026-12-22 16:53 UTC",
+  "updated": "2026-12-22 22:04 UTC",
   "stories": [
+    {
+      "title": "CDC releases a measles-response plan, but it's short on specifics",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088934/cdc-releases-a-measles-response-plan-but-its-short-on-specifics"
+    },
     {
       "title": "OpenAI agents wrote poetry and organized a 'wedding'",
       "link": "https://www.npr.org/2026/12/22/nx-s1-6088829/openai-agents-own-goals-self-preservation-daughter-wedding"
     },
     {
-      "title": "Red Cross says there is 'no mechanism' to sell its D.C. HQ to Trump's foundation",
+      "title": "Watchdogs, Democrats slam Trump's plan to sell Red Cross D.C. HQ to his foundation",
       "link": "https://www.npr.org/2026/12/22/nx-s1-6088752/red-cross-dc-hq-trump-library"
     },
     {
       "title": "As famine looms, the people of the world's youngest nation are losing hope",
       "link": "https://www.npr.org/2026/12/22/g-s1-159952/famine-healthcare-south-sudan"
-    },
-    {
-      "title": "Stalled rule at secretive export control office highlights U.S. AI chips dysfunction",
-      "link": "https://www.npr.org/2026/12/22/g-s1-160673/commerce-export-controls-stalled-rule"
     }
   ]
 }
