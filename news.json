@@ -1,7 +1,11 @@
 {
   "source": "NPR",
-  "updated": "2026-12-22 01:31 UTC",
+  "updated": "2026-12-22 09:01 UTC",
   "stories": [
+    {
+      "title": "2 SpaceX shares arrive in millions of Trump Accounts for children",
+      "link": "https://www.npr.org/2026/12/22/nx-s1-6088651/spacex-shares-children"
+    },
     {
       "title": "Congress just made it harder to sell Nvidia chips to China. Here's what's in the bill",
       "link": "https://www.npr.org/2026/12/21/nx-s1-6087207/congress-nvidia-china-export-control-bill"
@@ -13,10 +17,6 @@
     {
       "title": "2026: The images that stayed with us",
       "link": "https://www.npr.org/sections/the-picture-show/2026/12/21/g-s1-159407/2026-the-images-that-stayed-with-us"
-    },
-    {
-      "title": "The lawsuits are starting. When could we see more Epstein files?",
-      "link": "https://www.npr.org/2026/12/21/nx-s1-6088017/epstein-trump-doj-files"
     }
   ]
 }
