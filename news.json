@@ -1,22 +1,22 @@
 {
   "source": "NPR",
-  "updated": "2026-12-23 10:16 UTC",
+  "updated": "2026-12-23 17:26 UTC",
   "stories": [
+    {
+      "title": "Novelist William Kennedy, who made Albany his muse, dies at 98",
+      "link": "https://www.npr.org/2026/12/23/511471769/william-kennedy-dead"
+    },
     {
       "title": "Trump upended education in America. What can a new Congress do about it?",
       "link": "https://www.npr.org/2026/12/23/nx-s1-6044234/trump-education-department-democrat-controlled-congress"
-    },
-    {
-      "title": "Before patients can get psychedelics, the DEA has to relax its regulations",
-      "link": "https://www.npr.org/2026/12/23/nx-s1-6088899/psilocybin-mdma-dea-schedule"
     },
     {
       "title": "AI toys this Christmas? Not so fast, Santa. Experts say they're a bad idea",
       "link": "https://www.npr.org/2026/12/23/nx-s1-6088076/ai-toys-common-sense-media-child-development"
     },
     {
-      "title": "Trump has transformed government's oversight offices. Watchdog groups sound the alarm",
-      "link": "https://www.npr.org/2026/12/23/g-s1-160778/trump-nominations-inspector-general"
+      "title": "Senate Democrats ask watchdog to probe the integrity of U.S. statistics under Trump",
+      "link": "https://www.npr.org/2026/12/23/nx-s1-6089069/gao-data-integrity-labor-statistics-census"
     }
   ]
 }
