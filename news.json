@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-12-24 18:50 UTC",
+  "updated": "2026-12-24 23:31 UTC",
   "stories": [
+    {
+      "title": "Greetings from Nairobi's Machakos 'airport,' a hub for holiday travel",
+      "link": "https://www.npr.org/2026/12/24/g-s1-161067/nairobi-kenya-machakos-country-bus-station-airport-holiday-travel"
+    },
+    {
+      "title": "Small fixes helping cities like New York recover faster from heavy rains and floods",
+      "link": "https://www.npr.org/2026/12/24/g-s1-160976/small-fixes-helping-cities-like-new-york-recover-faster-from-heavy-rains-and-floods"
+    },
     {
       "title": "400+ nativity scenes bring wonder and whimsy to one church",
       "link": "https://www.npr.org/2026/12/24/nx-s1-6088206/400-nativity-scenes-bring-wonder-and-whimsy-to-one-church"
@@ -9,14 +17,6 @@
     {
       "title": "Russia and Ukraine accuse each other of violating Christmas ceasefire",
       "link": "https://www.npr.org/2026/12/24/nx-s1-6091208/russia-and-ukraine-accuse-each-other-of-violating-christmas-ceasefire"
-    },
-    {
-      "title": "Meteorologist discusses severe weather battering parts of the country",
-      "link": "https://www.npr.org/2026/12/24/nx-s1-6090592/meteorologist-discusses-severe-weather-battering-parts-of-the-country"
-    },
-    {
-      "title": "Suicide bomber kills 27 people, wounds about 20 at a funeral in northwestern Pakistan",
-      "link": "https://www.npr.org/2026/12/24/g-s1-161031/suicide-bombing-pakistan"
     }
   ]
 }
