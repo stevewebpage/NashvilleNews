@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-12-25 14:03 UTC",
+  "updated": "2026-12-25 19:54 UTC",
   "stories": [
+    {
+      "title": "Storms continue to disrupt travel as the holidays provide no break from winter's grasp",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6092052/storms-continue-to-disrupt-travel-as-the-holidays-provide-no-break-from-winters-grasp"
+    },
+    {
+      "title": "Gravity isn't enough. The spotted lanternfly's waste disposal system needs a catapult",
+      "link": "https://www.npr.org/2026/12/25/nx-s1-6081562/gravity-isnt-enough-the-spotted-lanternflys-waste-disposal-system-needs-a-catapult"
+    },
     {
       "title": "Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message",
       "link": "https://www.npr.org/2026/12/25/g-s1-161114/pope-leo-christmas-message"
@@ -9,14 +17,6 @@
     {
       "title": "Trump says he will sign a bill curbing China's access to advanced U.S. computing chips",
       "link": "https://www.npr.org/2026/12/25/g-s1-161111/trump-us-china-computing-chips"
-    },
-    {
-      "title": "From gospel and bluegrass to country and neo soul. This is what Christmastime sounds like in Nashville",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6064887/from-gospel-and-bluegrass-to-country-and-neo-soul-this-is-what-christmastime-sounds-like-in-nashville"
-    },
-    {
-      "title": "How 'love thy neighbor' became a political rallying cry",
-      "link": "https://www.npr.org/2026/12/25/nx-s1-6085670/how-love-thy-neighbor-became-a-political-rallying-cry"
     }
   ]
 }
