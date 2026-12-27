@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-12-27 17:24 UTC",
+  "updated": "2026-12-27 22:23 UTC",
   "stories": [
+    {
+      "title": "Lawmakers warn Trump not to attack Cuba as US flexes its muscle",
+      "link": "https://www.npr.org/2026/12/27/nx-s1-6093325/lawmakers-warn-trump-not-to-attack-cuba-as-us-flexes-its-muscle"
+    },
+    {
+      "title": "The number of confirmed Ebola cases in Congo tops 14,000, government says",
+      "link": "https://www.npr.org/2026/12/27/g-s1-161236/number-of-confirmed-ebola-cases-in-congo-tops-14000-government-says"
+    },
     {
       "title": "Israel kills Hezbollah military chief in major attack in Lebanon",
       "link": "https://www.npr.org/2026/12/27/g-s1-161208/israel-kills-hezbollah-military-chief-in-major-attack-in-lebanon"
@@ -9,14 +17,6 @@
     {
       "title": "Dementia symptoms can cause a psychiatric crisis. Healthcare systems aren't prepared",
       "link": "https://www.npr.org/2026/12/27/nx-s1-6035816/dementia-psychiatric-crisis-suicide-alzheimers-aging-montana"
-    },
-    {
-      "title": "Get stronger in 2027. Sign up for our 5-day Guide to Building Strength",
-      "link": "https://www.npr.org/2026/12/27/g-s1-160746/get-stronger-in-2027-sign-up-for-our-5-day-guide-to-building-strength"
-    },
-    {
-      "title": "Quiz: It's our good news in global health exam! Please, no peeking at your phone!",
-      "link": "https://www.npr.org/2026/12/27/g-s1-160423/quiz-global-health-good-news"
     }
   ]
 }
