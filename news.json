@@ -1,22 +1,22 @@
 {
   "source": "NPR",
-  "updated": "2026-12-30 17:42 UTC",
+  "updated": "2026-12-30 23:41 UTC",
   "stories": [
+    {
+      "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
+    },
+    {
+      "title": "California will ring in the New Year with heavy rain and snow",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096153/california-rain-flooding-extreme-weather"
+    },
+    {
+      "title": "Greetings from Iraq's central marshes, where water is returning after drought",
+      "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
+    },
     {
       "title": "Hacker steals Google's powerful AI code, feds search for attacker",
       "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
-    },
-    {
-      "title": "27 ways to change your life in 2027",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6095450/27-ways-to-change-your-life-in-2027"
-    },
-    {
-      "title": "Trump promises a 'free Cuba' at meeting of Latin American allies",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096041/trump-cuba-meeting-latin-american-allies"
-    },
-    {
-      "title": "In 2026, filmmaking turned to the artifice of storytelling",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6095111/2026-in-review-you-can-see-everything-reality-tv-movies-digger"
     }
   ]
 }
