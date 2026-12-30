@@ -1,7 +1,11 @@
 {
   "source": "NPR",
-  "updated": "2026-12-30 01:56 UTC",
+  "updated": "2026-12-30 09:26 UTC",
   "stories": [
+    {
+      "title": "Monster storms take aim at California with huge amounts of rain and snow possible",
+      "link": "https://www.npr.org/2026/12/30/g-s1-161654/monster-storms-california"
+    },
     {
       "title": "Life goes on in Havana the day after",
       "link": "https://www.npr.org/sections/the-picture-show/2026/12/29/g-s1-161590/life-havana-day-after-cuba-us-strikes"
@@ -13,10 +17,6 @@
     {
       "title": "8,000-year-old cave art under threat from mining boom in Turkey",
       "link": "https://www.npr.org/2026/12/29/nx-s1-6090087/turkey-cave-paintings-mining-art"
-    },
-    {
-      "title": "Mongolia enthrones 11-year-old boy as new spiritual leader, drawing China's criticism",
-      "link": "https://www.npr.org/2026/12/29/g-s1-161551/mongolia-enthrones-11-year-old-boy-as-new-spiritual-leader-drawing-chinas-criticism"
     }
   ]
 }
