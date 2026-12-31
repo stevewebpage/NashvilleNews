@@ -1,7 +1,11 @@
 {
   "source": "NPR",
-  "updated": "2026-12-30 23:41 UTC",
+  "updated": "2026-12-31 06:36 UTC",
   "stories": [
+    {
+      "title": "New Mexico lawmakers call for legal changes after probe into Epstein's Zorro Ranch",
+      "link": "https://www.npr.org/2026/12/30/nx-s1-6096173/new-mexico-lawmakers-call-for-legal-changes-after-probe-into-epsteins-zorro-ranch"
+    },
     {
       "title": "Institutional failure allowed for Epstein abuse at New Mexico ranch, new report shows",
       "link": "https://www.npr.org/2026/12/30/nx-s1-6096529/epstein-new-mexico-zorro-ranch"
@@ -13,10 +17,6 @@
     {
       "title": "Greetings from Iraq's central marshes, where water is returning after drought",
       "link": "https://www.npr.org/2026/12/30/g-s1-160759/iraq-marshes-drought"
-    },
-    {
-      "title": "Hacker steals Google's powerful AI code, feds search for attacker",
-      "link": "https://www.npr.org/2026/12/30/nx-s1-6096162/hacker-steals-googles-powerful-ai-code-feds-search-for-attacker"
     }
   ]
 }
