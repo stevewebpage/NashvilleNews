@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-12-31 15:21 UTC",
+  "updated": "2026-12-31 21:53 UTC",
   "stories": [
+    {
+      "title": "2026 was the year that AI became impossible to ignore",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
+    },
+    {
+      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
+      "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing"
+    },
     {
       "title": "12 picture books to keep your kids busy during winter break",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6044802/kids-books-2026"
@@ -9,14 +17,6 @@
     {
       "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
-    },
-    {
-      "title": "50 wonderful things from 2026",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6051003/50-wonderful-things-2026-movies-tv-books-sports"
-    },
-    {
-      "title": "4 tiny tweaks to help you get back into an old hobby",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6095447/4-tiny-tweaks-to-help-you-get-back-into-an-old-hobby"
     }
   ]
 }
