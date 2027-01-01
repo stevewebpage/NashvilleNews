@@ -1,7 +1,15 @@
 {
   "source": "NPR",
-  "updated": "2026-12-31 21:53 UTC",
+  "updated": "2027-01-01 02:47 UTC",
   "stories": [
+    {
+      "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
+    },
+    {
+      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
+      "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
+    },
     {
       "title": "2026 was the year that AI became impossible to ignore",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
@@ -9,14 +17,6 @@
     {
       "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
       "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing"
-    },
-    {
-      "title": "12 picture books to keep your kids busy during winter break",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6044802/kids-books-2026"
-    },
-    {
-      "title": "India minister says at least 65 people have been killed in an avalanche in Himalayan Kashmir",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6097252/india-65-people-killed-avalanche-himalayan-kashmir"
     }
   ]
 }
