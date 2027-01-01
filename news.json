@@ -1,22 +1,22 @@
 {
   "source": "NPR",
-  "updated": "2027-01-01 02:47 UTC",
+  "updated": "2027-01-01 11:15 UTC",
   "stories": [
+    {
+      "title": "A new 'Baywatch,' Season 3 of 'The Pitt' and more TV coming in January",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6095106/tv-2027-the-pitt-baywatch-neuromancer"
+    },
+    {
+      "title": "California high court rejects governor's request to commute hundreds of death row sentences",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6098528/california-high-court-rejects-governors-request-commute-hundreds-death-row-sentences"
+    },
+    {
+      "title": "The year ahead: What the world can expect in 2027",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6097248/year-ahead-world-2027"
+    },
     {
       "title": "Federal planning panel approves Trump's D.C. golf course plans, but legal hurdles remain",
       "link": "https://www.npr.org/2026/12/31/nx-s1-6097400/trump-dc-golf-course-planning-commission-approval"
-    },
-    {
-      "title": "The U.S. raises tariffs on vehicles and auto parts from Canada to 35%",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6069851/us-canada-auto-tariffs-35-percent"
-    },
-    {
-      "title": "2026 was the year that AI became impossible to ignore",
-      "link": "https://www.npr.org/2026/12/31/nx-s1-6085750/2026-year-in-ai"
-    },
-    {
-      "title": "In Greece, efforts grow to revive the craft of traditional wooden boat-building",
-      "link": "https://www.npr.org/2026/12/31/g-s1-126659/greece-wooden-boat-building-fishing"
     }
   ]
 }
