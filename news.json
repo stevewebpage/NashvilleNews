@@ -1,7 +1,11 @@
 {
   "source": "NPR",
-  "updated": "2027-01-01 18:55 UTC",
+  "updated": "2027-01-02 00:45 UTC",
   "stories": [
+    {
+      "title": "The U.S. and Israel have launched new strikes against Iran",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
+    },
     {
       "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
       "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
@@ -13,10 +17,6 @@
     {
       "title": "'The Joy of Cooking' enters the public domain — with banter and Prohibition-era cocktails",
       "link": "https://www.npr.org/2027/01/01/nx-s1-6095403/joy-of-cooking-irma-rombauer-jose-andres"
-    },
-    {
-      "title": "Pope urges peace and salvation for world dominated by 'worship of power'",
-      "link": "https://www.npr.org/2027/01/01/g-s1-162028/pope-new-year-message"
     }
   ]
 }
