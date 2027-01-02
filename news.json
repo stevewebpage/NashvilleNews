@@ -1,22 +1,22 @@
 {
   "source": "NPR",
-  "updated": "2027-01-02 00:45 UTC",
+  "updated": "2027-01-02 07:47 UTC",
   "stories": [
+    {
+      "title": "Cuba shows strike damage as U.S. intelligence offers cautious assessment",
+      "link": "https://www.npr.org/sections/the-picture-show/2027/01/01/nx-s1-6098709/cuba-drones-strikes-havana"
+    },
+    {
+      "title": "The U.S. and Israel renew strikes on Iran",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6099071/the-u-s-and-israel-renew-strikes-on-iran"
+    },
+    {
+      "title": "Rose Bowl Game postponed as severe weather pummels Southern California",
+      "link": "https://www.npr.org/2027/01/01/nx-s1-6099053/rose-bowl-postponed-storm-california"
+    },
     {
       "title": "The U.S. and Israel have launched new strikes against Iran",
       "link": "https://www.npr.org/2027/01/01/nx-s1-6099077/us-israel-strike-iran"
-    },
-    {
-      "title": "New Year's storm batters California with more drenching rains and a blizzard in the mountains",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6098696/new-years-storm-batters-california"
-    },
-    {
-      "title": "Reporter's Notebook: Looking back at the year that upended the Kennedy Center",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6098035/reporters-notebook-looking-back-at-the-year-that-upended-the-kennedy-center"
-    },
-    {
-      "title": "'The Joy of Cooking' enters the public domain — with banter and Prohibition-era cocktails",
-      "link": "https://www.npr.org/2027/01/01/nx-s1-6095403/joy-of-cooking-irma-rombauer-jose-andres"
     }
   ]
 }
